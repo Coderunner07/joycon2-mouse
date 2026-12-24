@@ -63,6 +63,10 @@ tests/selftest.sh
 The tests use simulated Bluetooth and send no real clicks or keys. The checks that need a real controller are in
 [TEST-CHECKLIST.md](TEST-CHECKLIST.md).
 
+## License
+
+SidePointer's own code is under the [MIT License](LICENSE). The third-party code below keeps its own licenses.
+
 ## Credits
 
 Includes or adapts code from [Joycon2forMac](https://github.com/seitanmen/Joycon2forMac) (MIT),
