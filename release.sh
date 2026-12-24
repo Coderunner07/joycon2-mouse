@@ -6,9 +6,9 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-# TODO before selling: change com.example.sidepointer in app/Info.plist to
-# nl.nyasb.sidepointer, only once nyasb.nl is owned. Do it BEFORE customers
-# install: macOS ties permissions and settings to the id.
+# TODO before selling: change com.example.sidepointer in app/Info.plist to a
+# permanent id of Marc Yeung's own. Do it BEFORE customers install: macOS ties
+# permissions and settings to the id.
 PLACEHOLDERS=$(grep -cE 'com\.example|&lt;OWNER&gt;' app/Info.plist || true)
 
 APP=dist/SidePointer.app

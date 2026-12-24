@@ -48,7 +48,7 @@ Rules: features frozen (bug fixes allowed), headless work only, nothing signed f
 - Run TEST-CHECKLIST.md on real hardware (both Joy-Cons), including the hand checks. The current build has
   not been launched. Scanning changes especially need a real reconnect test.
 - Menu tests (SIDEPOINTER_UI_TESTS=1) and any app launch: need his yes for that run.
-- Own nyasb.nl, then set the bundle id to nl.nyasb.sidepointer.
+- Choose a permanent bundle id of your own to replace com.example.sidepointer.
 - Approve PRIVACY.md (contact address added).
 - Check that the name SidePointer is available.
 - Native-speaker check of the Dutch text (STORE.md, PRIVACY.md).
