@@ -1,0 +1,7 @@
+SidePointer works with Joy-Con 2 controllers. It is an independent product, not affiliated with, endorsed or supported by Nintendo or Apple. Joy-Con and Nintendo Switch are trademarks of Nintendo.
+
+Third-party code (full license texts are in the app under Contents/Resources/LICENSES):
+
+• Joycon2forMac — © 2025 seitanmen — MIT License
+• joycon2cpp (TheFrano) — © 2025 Frano — MIT License
+• Joycon2test (yujimny) — Apache License 2.0. The controller data-packet reader is adapted from this project: translated to Objective-C++ and modified.
