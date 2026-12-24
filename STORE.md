@@ -1,4 +1,4 @@
-# SidePointer by NYASB: store text (DRAFT)
+# SidePointer by Marc Yeung: store text (DRAFT)
 
 **Do not publish yet.** The hardware test in TEST-CHECKLIST.md has not passed. The descriptions say what
 the app is built to do. Remove any feature that fails the test.
@@ -7,7 +7,7 @@ Free. Optional tip, unlocks nothing.
 
 ## Description (English)
 
-SidePointer by NYASB is a menu bar app that lets you use a left or right Joy-Con 2 controller, one at a time, as a
+SidePointer by Marc Yeung is a menu bar app that lets you use a left or right Joy-Con 2 controller, one at a time, as a
 mouse for your Mac. Set the controller on a flat surface and its optical sensor moves the cursor, while its
 buttons click and its stick scrolls. You can change what the buttons do, hold a button to slow the cursor or
 to scroll by moving the controller, and use a gyro pointer mode to move the cursor by aiming the controller.
@@ -19,7 +19,7 @@ Switch are trademarks of Nintendo.
 
 ## Beschrijving (Nederlands)
 
-SidePointer by NYASB is een menubalk-app waarmee je een linker of rechter Joy-Con 2-controller, één tegelijk, als
+SidePointer by Marc Yeung is een menubalk-app waarmee je een linker of rechter Joy-Con 2-controller, één tegelijk, als
 muis voor je Mac kunt gebruiken. Leg de controller op een vlakke ondergrond: de optische sensor beweegt de
 cursor, met de knoppen klik je en met de stick scrol je. Je kunt instellen wat de knoppen doen, een knop
 ingedrukt houden om de cursor te vertragen of om te scrollen door de controller te bewegen, en met de

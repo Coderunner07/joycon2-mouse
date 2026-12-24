@@ -1,4 +1,4 @@
-# SidePointer by NYASB: privacy statement (DRAFT, needs owner approval)
+# SidePointer by Marc Yeung: privacy statement (DRAFT, needs owner approval)
 
 ## English
 

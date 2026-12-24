@@ -1,6 +1,7 @@
 # SidePointer
 
 A macOS menu bar app that lets you use a left or right Joy-Con 2 controller, one at a time, as a mouse.
+Made by Marc Yeung.
 
 > **Status: not yet tested on real hardware.** The automated checks pass with simulated Bluetooth, but
 > pairing, movement and clicking have not been confirmed with a real controller in this version.
@@ -65,7 +66,7 @@ The tests use simulated Bluetooth and send no real clicks or keys. The checks th
 
 ## License
 
-SidePointer's own code is under the [MIT License](LICENSE). The third-party code below keeps its own licenses.
+SidePointer is made by Marc Yeung. Its own code is under the [MIT License](LICENSE). The third-party code below keeps its own licenses.
 
 ## Credits
 
