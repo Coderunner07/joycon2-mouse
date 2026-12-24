@@ -17,7 +17,7 @@ SidePointer does not collect or send any data. It has no account, analytics, adv
 - **Tips:** SidePointer is free. A tip is optional, is paid outside the app, and is handled by the payment
   service under its own privacy policy.
 
-Contact: <CONTACT ADDRESS, to be chosen by the owner>
+Contact: marcyeung.box@gmail.com
 
 ## Nederlands
 
@@ -36,4 +36,4 @@ netwerkfuncties.
 - **Fooi:** SidePointer is gratis. Een fooi is optioneel, wordt buiten de app betaald en door de betaaldienst
   verwerkt volgens diens eigen privacybeleid.
 
-Contact: <CONTACTADRES, door de eigenaar te kiezen>
+Contact: marcyeung.box@gmail.com

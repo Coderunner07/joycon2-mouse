@@ -49,7 +49,7 @@ Rules: features frozen (bug fixes allowed), headless work only, nothing signed f
   not been launched. Scanning changes especially need a real reconnect test.
 - Menu tests (SIDEPOINTER_UI_TESTS=1) and any app launch: need his yes for that run.
 - Own nyasb.nl, then set the bundle id to nl.nyasb.sidepointer.
-- Approve PRIVACY.md and give a contact address.
+- Approve PRIVACY.md (contact address added).
 - Check that the name SidePointer is available.
 - Native-speaker check of the Dutch text (STORE.md, PRIVACY.md).
 - Apple Developer Program, Developer ID certificate and notary login; then signing and notarization.
